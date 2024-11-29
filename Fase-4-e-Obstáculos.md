@@ -50,6 +50,11 @@ public class Coleta : MonoBehaviour
 
 }
 ```
+- **O script Coleta gerencia a coleta de "moscas" em um jogo e a remoção de "paredes" após o jogador coletar um número específico de moscas. Ele também interage com objetos do tipo "Simbolo", desativando-os quando o jogador os coleta. O contador de moscas (nummosca) é central para o progresso do jogo, levando à destruição de obstáculos após a coleta de um número suficiente de objetos.**
+
+
+
+
 
 # Obstáculos - ZibZib
 
