@@ -2,7 +2,7 @@
 ## Ideia
 ## Códigos
 
-# Obstáculos
+# Obstáculos - ZibZib
 
 ![WhatsApp_Image_2024-10-26_at_18 00 36-removebg-preview](https://github.com/user-attachments/assets/81b6c598-90d2-43fc-8ad6-e2a1070eae0e)
 
