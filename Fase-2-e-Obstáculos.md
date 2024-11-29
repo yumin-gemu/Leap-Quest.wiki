@@ -1,1 +1,7 @@
-aaaa
+# Fase
+## Ideia
+## Códigos
+
+# Obstáculos
+## Ideias 
+## Códigos
