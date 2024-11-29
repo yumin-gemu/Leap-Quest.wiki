@@ -1,1 +1,3 @@
-aaaa
+# Fase
+## Ideia
+## Codígos
