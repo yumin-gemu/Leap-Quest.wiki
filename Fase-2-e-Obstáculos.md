@@ -104,4 +104,4 @@ public class Carro : MonoBehaviour
 }
 ```
 
-- **Este script controla os Troncos em movimento contínuo ao longo do eixo x. Ele começa em uma posição determinada por um objeto de "nascimento" cujo nome inclui um índice (i), e sempre que o tronco colide com um objeto marcado com a tag "Delete", ele retorna à sua posição inicial. O movimento do tronco é controlado pela função transform.Translate, e a posição inicial é definida no Start(). Esse tipo de comportamento pode ser útil em jogos onde o tronco (ou objeto) precisa se mover de forma constante e ser reiniciado após colisões específicas.**
+- **Este script controla os Troncos em movimento contínuo ao longo do eixo x. Ele começa em uma posição determinada por um objeto de "nascimento" cujo nome inclui um índice (i), e sempre que o tronco colide com um objeto marcado com a tag "Delete", ele retorna à sua posição inicial. O movimento do tronco é controlado pela função transform.Translate, e a posição inicial é definida no Start().**
