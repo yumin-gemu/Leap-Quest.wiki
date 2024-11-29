@@ -104,7 +104,7 @@ public class Carro : MonoBehaviour
     }
 }
 ```
-- Este script controla os carros em movimento contínuo ao longo do eixo x. Ele começa em uma posição determinada por um objeto de "nascimento" cujo nome inclui um índice (i), e sempre que o caminhão colide com um objeto marcado com a tag "Delete", ele retorna à sua posição inicial. O movimento do caminhão é controlado pela função transform.Translate, e a posição inicial é definida no Start(). Esse tipo de comportamento pode ser útil em jogos onde o caminhão (ou objeto) precisa se mover de forma constante e ser reiniciado após colisões específicas.
+- **Este script controla os carros em movimento contínuo ao longo do eixo x. Ele começa em uma posição determinada por um objeto de "nascimento" cujo nome inclui um índice (i), e sempre que o caminhão colide com um objeto marcado com a tag "Delete", ele retorna à sua posição inicial. O movimento do caminhão é controlado pela função transform.Translate, e a posição inicial é definida no Start().**
 
 ***
 
