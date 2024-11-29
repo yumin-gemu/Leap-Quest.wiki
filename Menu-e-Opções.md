@@ -1,8 +1,12 @@
 # Menu
 
-![WhatsApp Image 2024-11-29 at 10 28 11](https://github.com/user-attachments/assets/8e078f40-3fcb-4ac9-8275-f27f18f94194)
+![WhatsApp Image 2024-11-29 at 10 28 11](https://github.com/user-attachments/assets/e0ef6fc2-db15-4f3e-9736-01bbb26c7839)
 
-![WhatsApp Image 2024-11-29 at 10 28 11 (1)](https://github.com/user-attachments/assets/4c128acb-9f4d-4d7d-a752-d7d74e9ca6f4)
+![WhatsApp Image 2024-11-29 at 10 28 11 (1)](https://github.com/user-attachments/assets/063a0304-0ffb-426d-8d9a-acfe146e7d07)
+
+### Tela de morte versão final
+
+![Captura de tela 2024-11-29 105351](https://github.com/user-attachments/assets/7a78c751-e2de-4982-b33e-b741addb468a)
 
 
 ## Ideias de menu
