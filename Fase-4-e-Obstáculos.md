@@ -102,7 +102,7 @@ public class PontosMOValien : MonoBehaviour
     }
 }
 ```
-- **Este script cria um movimento cíclico de um alien entre vários pontos definidos em um caminho. O alien se move de ponto a ponto, olhando para a direção do próximo ponto à medida que avança. Quando o alien chega ao último ponto, ele retorna ao primeiro ponto e reinicia o ciclo. Isso pode ser útil para criar padrões de movimento, como patrulhamento ou movimento circular.**
+- **Este script cria um movimento cíclico de um alien entre vários pontos definidos em um caminho. O alien se move de ponto a ponto, olhando para a direção do próximo ponto à medida que avança. Quando o alien chega ao último ponto, ele retorna ao primeiro ponto e reinicia o ciclo.**
 
 ### Visão dos Aliens
 
