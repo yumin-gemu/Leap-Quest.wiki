@@ -48,6 +48,7 @@ public class PontosMOValien : MonoBehaviour
     }
 }
 ```
+- **Este script cria um movimento cíclico de um alien entre vários pontos definidos em um caminho. O alien se move de ponto a ponto, olhando para a direção do próximo ponto à medida que avança. Quando o alien chega ao último ponto, ele retorna ao primeiro ponto e reinicia o ciclo. Isso pode ser útil para criar padrões de movimento, como patrulhamento ou movimento circular.**
 
 ### Visão dos Aliens
 
@@ -104,3 +105,4 @@ public class visaoAlien : MonoBehaviour
     }
 }
 ```
+- **Este script simula o comportamento de um alien que tem uma visão representada por uma luz de foco (spotlight). Quando o jogador entra na área de detecção do alien e não há obstáculos entre eles, o alien detecta o jogador, muda a cor da luz para vermelho e desativa o movimento do jogador. Isso termina com o carregamento de uma cena de "Game Over". O alien usa um cone de visão e verifica se o jogador está dentro da área de visão e se há alguma obstrução no caminho antes de realizar essas ações.**
