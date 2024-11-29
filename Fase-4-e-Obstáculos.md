@@ -1,6 +1,55 @@
 # Fase
+
+![WhatsApp Image 2024-11-29 at 11 34 02](https://github.com/user-attachments/assets/34b752ff-acdf-48e4-b9f5-225635248a3b)
+
+![Captura de tela 2024-11-29 114342](https://github.com/user-attachments/assets/d7f138fc-6a1e-4f90-893a-b6395f575a7c)
+
 ## Ideia
+
+![cena 4](https://github.com/user-attachments/assets/60b5119a-82cd-4e16-8b1b-f7df4b93ba5b)
+
+
+
 ## Códigos
+
+``` C#
+using UnityEngine;
+
+public class Coleta : MonoBehaviour
+{
+    public int nummosca = 0;
+    int quantidade = 1;
+    public GameObject Paredes;
+
+    void Somarmosca()
+    {
+        nummosca++;    
+    }
+
+    public void FixedUpdate()
+    {
+        if (nummosca > 4)
+        {
+            Destroy(Paredes);
+        }
+    }
+
+    private void OnTriggerEnter (Collider other)
+    {
+        if (other.name == "Simbolo")
+        { 
+            other.gameObject.SetActive(false);
+        }
+        else if (other.name == "mosca")
+        {
+            Debug.Log("Objeto coletado! ");
+            other.gameObject.SetActive(false);
+            Somarmosca();
+        }
+    }
+
+}
+```
 
 # Obstáculos - ZibZib
 
