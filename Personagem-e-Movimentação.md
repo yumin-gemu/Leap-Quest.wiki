@@ -21,9 +21,14 @@
 - Roupa casual
 
 
-# Movimentação
+# Movimentação e Pulo
 
 ## Animações
+
+
+https://github.com/user-attachments/assets/68972a95-dc04-4b68-946f-4195141f155e
+
+
 
 ## Códigos
 
