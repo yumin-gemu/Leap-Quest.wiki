@@ -20,7 +20,7 @@
 
 ## Códigos
 
-- Código carro
+### Código carro
 
 ``` C#
 using System.Collections;
@@ -108,7 +108,7 @@ public class Carro : MonoBehaviour
 
 ***
 
-- Código caminhão
+### Código caminhão
 
 ``` C# 
 using System.Collections;
